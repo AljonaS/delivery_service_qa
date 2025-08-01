@@ -1,0 +1,84 @@
+Test Plan for Tallinn Delivery Service
+Test Plan ID: TestPlanTD-001
+Project Name: Tallinn Delivery
+Testing Period: January 4, 2024 – January 22, 2024
+Report Submission Date: January 25, 2024
+
+  Objectives
+The goal of this test plan is to verify the functionality of all modules of the Tallinn Delivery system, assess their interaction, and evaluate the user experience for end users.
+To achieve this, we will:
+Design test scenarios and test cases for all functional requirements
+Select appropriate testing methods
+Set up the test environment
+Execute tests and prepare a final test report
+
+  Scope of Testing
+System Under Test: Tallinn Delivery – a delivery process management platform composed of:
+Client Module (Frontend web app)
+Courier Module (Mobile app)
+Server Module (API backend)
+Database for order and user data
+
+  Test Environment
+Frontend Web (Client Module)
+OS: Windows
+Browsers: Chrome (v105+)
+Screen Resolution: 1280x720 and above
+Backend API (Server Module)
+API Documentation: Swagger
+Mobile App (Courier Module)
+OS: Android 11 and above
+Screen Resolution: 750x1334 and higher
+Orientation: Portrait only
+
+  Features to Be Tested
+Client Module (Web)
+User login (authorization)
+User logout
+New order creation
+Order confirmation
+Order search by order number
+Order status tracking
+Courier Module (Mobile App)
+Courier login
+Set order status to “Accepted”
+Set order status to “In Progress”
+Set order status to “Delivered”
+
+Server Module
+Storage and processing of courier and order data
+Storage and processing of client and order data
+
+GUI Testing
+GUI elements in Client and Courier modules will be verified against Figma mockups
+
+  Features Not to Be Tested
+Mobile version of the Client module (responsive/mobile web)
+Landscape orientation in the Courier mobile app
+
+  Test Approach
+Integration Testing – Verify interaction between modules
+System Testing – Test the complete end-to-end system
+Non-functional Testing – Usability and GUI verification for Client and Courier apps
+
+ Entry Criteria
+All requirements are defined and testable
+The test environment is available and configured
+The application build is stable for testing
+
+  Exit Criteria
+All test cases are executed and passed
+All critical bugs are resolved
+End-to-end testing is completed successfully
+
+   Suspension Criteria
+Critical defects that block testing or system functionality
+Testing results indicate system is not meeting quality standards
+
+  Resumption Criteria
+Critical defects are resolved and verified
+System updates or fixes are deployed and retested
+
+   Risk Assessment
+Inaccessibility of the test environment
+Underestimation of time required for full test coverage
